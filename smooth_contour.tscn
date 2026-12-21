@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://26lghp184o1l"]
+
+[ext_resource type="Script" uid="uid://65ydscfisdek" path="res://smooth_contour.gd" id="1_llotb"]
+
+[node name="Smooth contour" type="Node2D" unique_id=1177389266]
+script = ExtResource("1_llotb")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=367527711]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1860583419]
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=939759519]
+offset_right = 8.0
+offset_bottom = 8.0

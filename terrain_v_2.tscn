@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dsh6olrt7s73x"]
+
+[ext_resource type="Script" uid="uid://byhtuo8mb08tx" path="res://terrain_v_2.gd" id="1_cqtag"]
+[ext_resource type="Texture2D" uid="uid://1is04uoxqytt" path="res://cliffs.jpeg" id="2_2pcab"]
+[ext_resource type="Texture2D" uid="uid://cov3ex3sowrvh" path="res://ground.jpeg" id="3_g5r4i"]
+[ext_resource type="Texture2D" uid="uid://cckk1p3joua14" path="res://liquids.jpeg" id="4_moui6"]
+[ext_resource type="Texture2D" uid="uid://dgchvgfn46l5s" path="res://mountain crowns.jpeg" id="5_g4kux"]
+[ext_resource type="Texture2D" uid="uid://hymo73jv87fk" path="res://props.jpeg" id="6_x1r3f"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hex8r"]
+texture = ExtResource("2_2pcab")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4abvq"]
+texture = ExtResource("3_g5r4i")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wo0d1"]
+texture = ExtResource("4_moui6")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v5x1c"]
+texture = ExtResource("5_g4kux")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ubasa"]
+texture = ExtResource("6_x1r3f")
+
+[sub_resource type="TileSet" id="TileSet_cpae6"]
+sources/1 = SubResource("TileSetAtlasSource_hex8r")
+sources/2 = SubResource("TileSetAtlasSource_4abvq")
+sources/3 = SubResource("TileSetAtlasSource_wo0d1")
+sources/4 = SubResource("TileSetAtlasSource_v5x1c")
+sources/5 = SubResource("TileSetAtlasSource_ubasa")
+
+[node name="Terrain V2" type="Node2D" unique_id=965193285]
+script = ExtResource("1_cqtag")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1659809493]
+tile_set = SubResource("TileSet_cpae6")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1614971877]
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=730651419]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1316090152]

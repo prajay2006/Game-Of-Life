@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bm188kkj80bjo"]
+
+[ext_resource type="Script" uid="uid://6rotf6g0jwmj" path="res://perlin__noice.gd" id="1_nvjs4"]
+[ext_resource type="Texture2D" uid="uid://dof3s3itspw6v" path="res://terrain_tiles_TEST.png" id="2_41th0"]
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_52gqw"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kttmo"]
+texture = ExtResource("2_41th0")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_pigsx"]
+physics_layer_0/collision_layer = 1
+terrain_set_0/mode = 0
+sources/0 = SubResource("TileSetScenesCollectionSource_52gqw")
+sources/1 = SubResource("TileSetAtlasSource_kttmo")
+
+[node name="Perlin _Noice" type="Node2D" unique_id=57410891]
+script = ExtResource("1_nvjs4")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=568867715]
+tile_set = SubResource("TileSet_pigsx")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1423641835]
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=1844533809]
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Random"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1472224480]

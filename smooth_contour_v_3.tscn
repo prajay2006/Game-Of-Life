@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://oflbruyt22pf"]
+
+[ext_resource type="Script" uid="uid://d32jx28c2cfa5" path="res://smooth_contour_v_3.gd" id="1_xbe5r"]
+
+[node name="Smooth Contour V3" type="Node2D" unique_id=896959722]
+script = ExtResource("1_xbe5r")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1309564775]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=385970327]

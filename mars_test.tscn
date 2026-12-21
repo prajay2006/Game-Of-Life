@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://o3ixvl53p4s0"]
+
+[ext_resource type="Script" uid="uid://dk6ap8r61n1v4" path="res://mars_test.gd" id="1_fgsd1"]
+[ext_resource type="Texture2D" uid="uid://jpuqu1ne0hkh" path="res://terrain_tiles_MARS.png" id="2_7m4n8"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rupw3"]
+texture = ExtResource("2_7m4n8")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_7m4n8"]
+sources/0 = SubResource("TileSetAtlasSource_rupw3")
+
+[node name="MarsTest" type="Node2D" unique_id=200267283]
+script = ExtResource("1_fgsd1")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=687097219]
+tile_set = SubResource("TileSet_7m4n8")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1636275275]
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=1308314310]
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Random"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=468200342]
